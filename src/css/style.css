@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url("../fotos/dark-phone-1000-x-1778-background-pqpfca008olbjpm8.jpg");
+    color: white;
+    border-radius: 100%;
+}
+
+.produtos {
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+    text-align: center;
+    padding: 10vh 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10vh 20vh;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.botao {
+    font-size: 25px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    color: rgb(245, 5, 5);
+}

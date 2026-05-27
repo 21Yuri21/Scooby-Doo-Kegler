@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/pagina.css">
+    <title>Formulario de escrição</title>
+</head>
+
+<body>
+    <main>
+        <form id="formulario">
+            <div id="inputs">
+                <input type="text" placeholder="Nome *" required>
+                <span class="error-message" id="nome-error"></span>
+                <p class="mensagem-status"></p>
+
+                <input type="email" placeholder="E-mail *" required>
+                <span class="error-message" id="email-error"></span>
+                <p class="mensagem-status"></p>
+
+                <input type="tel" placeholder="Telefone *" required>
+                <span class="error-message" id="telefone-error"></span>
+                <p class="mensagem-status"></p>
+
+                <input type="endereco" placeholder="Endereço *" required>
+                <span class="error-message" id="endereco-error"></span>
+                <p class="mensagem-status"></p>
+
+            </div>
+            <div class="botao">
+                <p><strong>*Campos Obrigatórios</strong></p>
+                <button type="submit" onclick="enviarFormulario(event)">Enviar</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="./src/index.js"></script>
+</body>
+
+</html>
